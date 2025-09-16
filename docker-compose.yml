@@ -1,0 +1,9 @@
+name: tensorflowme
+
+services:
+  tfme:
+    container_name: tensorflow
+    image: tensorflow:1.5
+    build:
+      context: .
+
